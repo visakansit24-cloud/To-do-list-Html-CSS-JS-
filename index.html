@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Professional To-Do App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a onclick="toggleTheme()">🌙 Theme</a>
+</nav>
+
+<div class="app">
+  <h2>Advanced To-Do List</h2>
+
+  <div class="progress">
+    <span id="progressBar"></span>
+  </div>
+
+  <div class="input-box">
+    <input id="taskInput" placeholder="New task (Press Enter)">
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+  </div>
+
+  <button class="add-btn" onclick="addTask()">Add Task</button>
+
+  <input class="search" id="search" placeholder="Search tasks..." oninput="render()">
+
+  <ul id="list"></ul>
+</div>
+
+<footer>© 2025 Advanced Productivity App</footer>
+<script src="script.js"></script>
+</body>
+</html>
